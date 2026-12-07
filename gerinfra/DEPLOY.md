@@ -298,14 +298,6 @@ Faça estes testes **com contas próprias de um ambiente novo**:
 
 O código permite instalar uma **nova instância**, desde que o avaliador tenha acesso a Node/Docker (localmente) ou configure contas próprias nos provedores (online). O projeto também pode ser mostrado pela URL pública existente, com credenciais de demonstração fornecidas separadamente de forma segura, se necessário.
 
-### Checklist para entrega à professora
-
-- [ ] Baixar o ZIP da branch `deploy/producao-2026`.
-- [ ] Conferir `README.md` e este `gerinfra/DEPLOY.md`.
-- [ ] Confirmar que a pasta `gerinfra` contém frontend, backend, Keycloak e Prisma.
-- [ ] Não incluir arquivos `.env` com senhas, tokens, dumps de banco ou credenciais reais.
-- [ ] Enviar a URL do sistema online como forma adicional de apresentação, se desejado.
-- [ ] Esclarecer que a **execução local utiliza banco próprio** e que **hospedar outra cópia exige configurar Vercel/Render/Neon/Keycloak**.
 
 ## 13. Documentos complementares
 
